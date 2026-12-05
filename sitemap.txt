@@ -20,6 +20,8 @@ https://ryzfsu.github.io/papers/small-height-lacunary-irrationality-exponent.htm
 https://ryzfsu.github.io/papers/binary-lacunary-irrationality-exponent.html
 https://ryzfsu.github.io/papers/equal-radicals-power-saving-two-thirds.html
 https://ryzfsu.github.io/papers/equal-radicals-consecutive-products.html
+https://ryzfsu.github.io/papers/lucas-lehmer-repeated-prime-supports.html
+https://ryzfsu.github.io/papers/quadratic-powers-repeated-prime-supports.html
 https://ryzfsu.github.io/papers/exponential-integrals-bessel-kummer-relations.html
 https://ryzfsu.github.io/papers/li2-integer-reciprocals-irrationality.pdf
 https://ryzfsu.github.io/papers/li2-half-irrationality.pdf
@@ -42,6 +44,8 @@ https://ryzfsu.github.io/papers/small-height-lacunary-irrationality-exponent.pdf
 https://ryzfsu.github.io/papers/binary-lacunary-irrationality-exponent.pdf
 https://ryzfsu.github.io/papers/equal-radicals-power-saving-two-thirds.pdf
 https://ryzfsu.github.io/papers/equal-radicals-consecutive-products.pdf
+https://ryzfsu.github.io/papers/lucas-lehmer-repeated-prime-supports.pdf
+https://ryzfsu.github.io/papers/quadratic-powers-repeated-prime-supports.pdf
 https://ryzfsu.github.io/papers/exponential-integrals-bessel-kummer-relations.pdf
 https://ryzfsu.github.io/html/li2-integer-reciprocals-irrationality/
 https://ryzfsu.github.io/html/li2-half-irrationality/

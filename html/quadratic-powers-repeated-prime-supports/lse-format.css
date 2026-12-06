@@ -1,0 +1,18 @@
+.ltx_font_typewriter,
+.ltx_url {
+  overflow-wrap: anywhere;
+}
+
+/* Let list prose wrap within each clause. Keep display scrolling local. */
+[id="S1.Thmtheorem1"] .ltx_enumerate .ltx_item {
+  white-space: normal;
+}
+[id="S1.Thmtheorem1"] .ltx_item > .ltx_tag + .ltx_para {
+  display: block;
+}
+[id="S1.Thmtheorem1"] .ltx_item > .ltx_tag + .ltx_para > .ltx_p {
+  display: block;
+}
+[id="S1.Thmtheorem1"] .ltx_item > .ltx_tag {
+  float: left;
+}

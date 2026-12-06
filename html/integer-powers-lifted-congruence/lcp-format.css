@@ -1,0 +1,30 @@
+.ltx_font_typewriter,
+.ltx_url {
+  overflow-wrap: anywhere;
+}
+
+/* Let list prose wrap within each clause. Keep display scrolling local. */
+[id="S1.Thmtheorem1"] .ltx_enumerate .ltx_item {
+  white-space: normal;
+}
+[id="S1.Thmtheorem1"] .ltx_item > .ltx_tag + .ltx_para {
+  display: block;
+}
+[id="S1.Thmtheorem1"] .ltx_item > .ltx_tag + .ltx_para > .ltx_p {
+  display: block;
+}
+[id="S1.Thmtheorem1"] .ltx_item > .ltx_tag {
+  float: left;
+}
+
+/* Allow the long inline calculation to wrap between its math expressions. */
+[id="S3.p3"] mjx-container {
+  white-space: normal;
+}
+
+/* Leave room for inline MathJax glyphs that extend past their advance width. */
+[id="S3.p3"],
+[id="S4.SS1.p6"] {
+  box-sizing: border-box;
+  padding-right: 0.75rem;
+}

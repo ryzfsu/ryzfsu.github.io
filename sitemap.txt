@@ -70,6 +70,7 @@ https://ryzfsu.github.io/html/small-height-lacunary-irrationality-exponent/
 https://ryzfsu.github.io/html/binary-lacunary-irrationality-exponent/
 https://ryzfsu.github.io/html/equal-radicals-power-saving-two-thirds/
 https://ryzfsu.github.io/html/equal-radicals-consecutive-products/
+https://ryzfsu.github.io/html/integer-powers-lifted-congruence/
 https://ryzfsu.github.io/html/lucas-lehmer-repeated-prime-supports/
 https://ryzfsu.github.io/html/quadratic-powers-repeated-prime-supports/
 https://ryzfsu.github.io/html/exponential-integrals-bessel-kummer-relations/

@@ -80,3 +80,4 @@ https://ryzfsu.github.io/lean/small-height-lacunary/
 https://ryzfsu.github.io/lean/abc-log-bound-two-ninths/
 https://ryzfsu.github.io/lean/abc-log-bound-subexponential/
 https://ryzfsu.github.io/lean/quadratic-powers-repeated-prime-supports/
+https://ryzfsu.github.io/lean/integer-powers-lifted-congruence/

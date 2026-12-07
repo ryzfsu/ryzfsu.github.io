@@ -1,4 +1,9 @@
 https://ryzfsu.github.io/
+https://ryzfsu.github.io/papers/hayes-characters-square-root-bound.html
+https://ryzfsu.github.io/papers/binary-prime-sums-modulo-variable-powers.html
+https://ryzfsu.github.io/papers/hayes-box-prime-sums-adjacent-degrees.html
+https://ryzfsu.github.io/papers/polynomial-prime-sums-prescribed-degrees.html
+https://ryzfsu.github.io/papers/polynomial-goldbach-exceptional-set.html
 https://ryzfsu.github.io/papers/li2-integer-reciprocals-irrationality.html
 https://ryzfsu.github.io/papers/li2-half-irrationality.html
 https://ryzfsu.github.io/papers/li2-third-irrationality.html
@@ -24,6 +29,11 @@ https://ryzfsu.github.io/papers/integer-powers-lifted-congruence.html
 https://ryzfsu.github.io/papers/lucas-lehmer-repeated-prime-supports.html
 https://ryzfsu.github.io/papers/quadratic-powers-repeated-prime-supports.html
 https://ryzfsu.github.io/papers/exponential-integrals-bessel-kummer-relations.html
+https://ryzfsu.github.io/papers/hayes-characters-square-root-bound.pdf
+https://ryzfsu.github.io/papers/binary-prime-sums-modulo-variable-powers.pdf
+https://ryzfsu.github.io/papers/hayes-box-prime-sums-adjacent-degrees.pdf
+https://ryzfsu.github.io/papers/polynomial-prime-sums-prescribed-degrees.pdf
+https://ryzfsu.github.io/papers/polynomial-goldbach-exceptional-set.pdf
 https://ryzfsu.github.io/papers/li2-integer-reciprocals-irrationality.pdf
 https://ryzfsu.github.io/papers/li2-half-irrationality.pdf
 https://ryzfsu.github.io/papers/li2-third-irrationality.pdf

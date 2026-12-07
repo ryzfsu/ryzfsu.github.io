@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://ryzfsu.github.io/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://ryzfsu.github.io/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://ryzfsu.github.io/papers/hayes-characters-square-root-bound.html</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://ryzfsu.github.io/papers/binary-prime-sums-modulo-variable-powers.html</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://ryzfsu.github.io/papers/hayes-box-prime-sums-adjacent-degrees.html</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://ryzfsu.github.io/papers/polynomial-prime-sums-prescribed-degrees.html</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://ryzfsu.github.io/papers/polynomial-goldbach-exceptional-set.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://ryzfsu.github.io/papers/li2-integer-reciprocals-irrationality.html</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://ryzfsu.github.io/papers/li2-half-irrationality.html</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://ryzfsu.github.io/papers/li2-third-irrationality.html</loc><lastmod>2026-11-16</lastmod></url>
@@ -26,6 +31,11 @@
   <url><loc>https://ryzfsu.github.io/papers/lucas-lehmer-repeated-prime-supports.html</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://ryzfsu.github.io/papers/quadratic-powers-repeated-prime-supports.html</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://ryzfsu.github.io/papers/exponential-integrals-bessel-kummer-relations.html</loc><lastmod>2026-11-17</lastmod></url>
+  <url><loc>https://ryzfsu.github.io/papers/hayes-characters-square-root-bound.pdf</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://ryzfsu.github.io/papers/binary-prime-sums-modulo-variable-powers.pdf</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://ryzfsu.github.io/papers/hayes-box-prime-sums-adjacent-degrees.pdf</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://ryzfsu.github.io/papers/polynomial-prime-sums-prescribed-degrees.pdf</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://ryzfsu.github.io/papers/polynomial-goldbach-exceptional-set.pdf</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://ryzfsu.github.io/papers/li2-integer-reciprocals-irrationality.pdf</loc><lastmod>2026-11-03</lastmod></url>
   <url><loc>https://ryzfsu.github.io/papers/li2-half-irrationality.pdf</loc><lastmod>2026-11-03</lastmod></url>
   <url><loc>https://ryzfsu.github.io/papers/li2-third-irrationality.pdf</loc><lastmod>2026-11-03</lastmod></url>

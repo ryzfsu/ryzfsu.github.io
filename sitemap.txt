@@ -95,3 +95,7 @@ https://ryzfsu.github.io/lean/abc-log-bound-two-ninths/
 https://ryzfsu.github.io/lean/abc-log-bound-subexponential/
 https://ryzfsu.github.io/lean/quadratic-powers-repeated-prime-supports/
 https://ryzfsu.github.io/lean/integer-powers-lifted-congruence/
+https://ryzfsu.github.io/lean/polynomial-goldbach-exceptional-set/
+https://ryzfsu.github.io/lean/binary-prime-sums-modulo-variable-powers/
+https://ryzfsu.github.io/lean/hayes-box-prime-sums-adjacent-degrees/
+https://ryzfsu.github.io/lean/polynomial-prime-sums-prescribed-degrees/

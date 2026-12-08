@@ -99,3 +99,4 @@ https://ryzfsu.github.io/lean/polynomial-goldbach-exceptional-set/
 https://ryzfsu.github.io/lean/binary-prime-sums-modulo-variable-powers/
 https://ryzfsu.github.io/lean/hayes-box-prime-sums-adjacent-degrees/
 https://ryzfsu.github.io/lean/polynomial-prime-sums-prescribed-degrees/
+https://ryzfsu.github.io/lean/hayes-characters-square-root-bound/

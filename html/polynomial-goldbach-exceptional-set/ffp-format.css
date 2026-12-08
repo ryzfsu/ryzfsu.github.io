@@ -1,0 +1,25 @@
+/* Page-only layout for the function-field prime-sum papers. */
+.ltx_font_typewriter,
+.ltx_url {
+  overflow-wrap: anywhere;
+}
+
+/* Let theorem list prose wrap within each clause (LSE fix). Displays keep local scrolling. */
+.ltx_theorem .ltx_enumerate .ltx_item {
+  white-space: normal;
+}
+.ltx_theorem .ltx_item > .ltx_tag + .ltx_para {
+  display: block;
+}
+.ltx_theorem .ltx_item > .ltx_tag + .ltx_para > .ltx_p {
+  display: block;
+}
+.ltx_theorem .ltx_item > .ltx_tag {
+  float: left;
+}
+
+/* Leave room for inline MathJax glyphs that extend past their advance width (as LCP S3.p3). */
+[id="S4.p1"] {
+  box-sizing: border-box;
+  padding-right: 0.75rem;
+}

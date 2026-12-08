@@ -1,0 +1,19 @@
+/* Page-only layout for the function-field prime-sum papers. */
+.ltx_font_typewriter,
+.ltx_url {
+  overflow-wrap: anywhere;
+}
+
+/* Let theorem list prose wrap within each clause (LSE fix). Displays keep local scrolling. */
+.ltx_theorem .ltx_enumerate .ltx_item {
+  white-space: normal;
+}
+.ltx_theorem .ltx_item > .ltx_tag + .ltx_para {
+  display: block;
+}
+.ltx_theorem .ltx_item > .ltx_tag + .ltx_para > .ltx_p {
+  display: block;
+}
+.ltx_theorem .ltx_item > .ltx_tag {
+  float: left;
+}

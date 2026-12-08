@@ -59,6 +59,10 @@ https://ryzfsu.github.io/papers/integer-powers-lifted-congruence.pdf
 https://ryzfsu.github.io/papers/lucas-lehmer-repeated-prime-supports.pdf
 https://ryzfsu.github.io/papers/quadratic-powers-repeated-prime-supports.pdf
 https://ryzfsu.github.io/papers/exponential-integrals-bessel-kummer-relations.pdf
+https://ryzfsu.github.io/html/hayes-characters-square-root-bound/
+https://ryzfsu.github.io/html/binary-prime-sums-modulo-variable-powers/
+https://ryzfsu.github.io/html/hayes-box-prime-sums-adjacent-degrees/
+https://ryzfsu.github.io/html/polynomial-prime-sums-prescribed-degrees/
 https://ryzfsu.github.io/html/li2-integer-reciprocals-irrationality/
 https://ryzfsu.github.io/html/li2-half-irrationality/
 https://ryzfsu.github.io/html/li2-third-irrationality/
